@@ -2,7 +2,7 @@
 
 export const PROFILE = {
   name: "Ahmed Elhadi",
-  title: "Senior Software Engineer",
+  title: "Software Engineer",
   location: "Abu Dhabi, UAE",
   timezone: "GMT+4",
   email: "ahmedelhadi.oh@gmail.com",
@@ -41,10 +41,10 @@ export const FOCUS = [
 
 export const EXPERIENCE = [
   {
-    role: "Senior Software Engineer",
+    role: "Software Engineer",
     org: "7 Pulse Events",
     place: "Dubai",
-    dates: "Feb 2024 — Present",
+    dates: "Feb 2025 — Present",
     bullets: [
       "Delivered a company-wide event management platform by building and owning the internal dashboard, public event websites and AWS infrastructure end to end.",
       "Replaced manual event operations for sales, organizers and managers, saving about 15 hours a week, by building a dashboard for storyboards, inventory, event planning and lead tracking.",
@@ -66,7 +66,7 @@ export const EXPERIENCE = [
     role: "Software Engineer",
     org: "AlphaForge Labs",
     place: "Dubai",
-    dates: "Feb 2022 — Feb 2024",
+    dates: "Feb 2022 — Feb 2025",
     bullets: [
       "Delivered a bespoke white-label trading platform to multiple clients by owning products end to end, from requirements and planning to delegation, deployment and monitoring.",
       "Enabled live trading for clients by building market data and order execution services and integrating third-party brokers.",

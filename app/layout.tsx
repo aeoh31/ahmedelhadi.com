@@ -19,11 +19,11 @@ const jetbrainsMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Ahmed Elhadi — Senior Software Engineer",
+  title: "Ahmed Elhadi — Software Engineer",
   description:
     "Software engineer with 5+ years building fintech, event and AI-powered platforms in Node.js, TypeScript and React on AWS. Based in Abu Dhabi, open to remote.",
   openGraph: {
-    title: "Ahmed Elhadi — Senior Software Engineer",
+    title: "Ahmed Elhadi — Software Engineer",
     description:
       "Software engineer with 5+ years building fintech, event and AI-powered platforms end to end, from APIs and event-driven services to the dashboards teams use every day.",
     type: "website",
